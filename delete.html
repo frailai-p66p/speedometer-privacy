@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0b0b0c" />
+<title>Удаление данных — Спидометр GPS</title>
+<style>
+  :root{--bg:#0b0b0c;--panel:#151517;--stroke:rgba(255,255,255,.12);--text:#f2f2f3;--muted:#9a9ca3;--accent:#ff6a1a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,"Inter",sans-serif;line-height:1.55;padding:24px 16px 48px}
+  .wrap{width:min(760px,100%);margin:0 auto}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .logo{width:40px;height:40px;border-radius:12px;background:radial-gradient(circle at 50% 45%,#2b2b2f 0%,#121214 70%);border:1px solid var(--stroke);display:grid;place-items:center;color:var(--accent);font-weight:700}
+  h1{font-size:26px;line-height:1.25;margin:20px 0 6px}
+  h2{font-size:18px;margin:26px 0 8px}
+  .muted{color:var(--muted);font-size:14px}
+  .card{background:var(--panel);border:1px solid var(--stroke);border-radius:14px;padding:16px 18px;margin:16px 0}
+  a{color:var(--accent)}
+  code{background:rgba(255,255,255,.07);padding:1px 6px;border-radius:6px;font-size:.92em}
+  hr{border:0;border-top:1px solid var(--stroke);margin:36px 0}
+  ul{padding-left:22px;margin:8px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">P</div>
+    <div>
+      <div style="font-weight:600">Спидометр GPS — скорость и HUD</div>
+      <div class="muted">PPL Apps · <code>com.frail.speedometer</code></div>
+    </div>
+  </header>
+
+  <section id="ru">
+    <h1>Удаление данных</h1>
+    <p class="muted">Приложение «Спидометр GPS — скорость и HUD» не требует аккаунта и не хранит ваши данные на наших серверах.</p>
+
+    <h2>Что хранится на телефоне</h2>
+    <ul>
+      <li>история поездок (дата, длительность, пробег, средняя и максимальная скорость);</li>
+      <li>настройки приложения: вид экрана, единицы, тема, язык, лимит скорости;</li>
+      <li>файлы GPX, которые вы сохранили сами, — в папке «Загрузки».</li>
+    </ul>
+    <div class="card">
+      <strong>Удалить прямо на устройстве.</strong> Откройте «Настройки Android → Приложения →
+      Спидометр GPS → Хранилище → Очистить данные» или просто удалите приложение.
+      Файлы GPX удаляются как обычные файлы. Копий на наших серверах нет, поэтому удаление
+      на устройстве окончательное.
+    </div>
+
+    <h2>Что уходит в аналитику и как это удалить</h2>
+    <p>С версии 1.0.32 приложение отправляет в Firebase Analytics (Google) обезличенную
+      статистику: модель и версию Android, версию приложения, язык интерфейса, идентификатор
+      экземпляра приложения, рекламный идентификатор и события — запуск приложения и
+      сохранение поездки с её итогами. Координаты, линия маршрута и история поездок в
+      аналитику не передаются.</p>
+    <div class="card">
+      <strong>Как запросить удаление.</strong> Напишите на
+      <a href="mailto:support@getpplapps.com?subject=Удаление данных — Спидометр GPS">support@getpplapps.com</a>
+      с темой «Удаление данных» и укажите модель телефона и примерную дату установки.
+      Мы найдём записи по идентификатору экземпляра приложения и удалим их в течение
+      30 дней, ответив на письмо. Автоматически аналитические данные хранятся 14 месяцев,
+      после чего удаляются Google по расписанию.
+    </div>
+
+    <h2>Что мы не собираем</h2>
+    <p>Имя, телефон, электронную почту, контакты, содержимое файлов и точную геолокацию.
+      GPS-координаты обрабатываются только на устройстве — они нужны, чтобы посчитать
+      скорость и нарисовать трек.</p>
+  </section>
+
+  <hr />
+
+  <section id="en" lang="en">
+    <h1>Data deletion</h1>
+    <p class="muted">“GPS Speedometer — HUD &amp; Track” has no account and keeps no copy of your data on our servers.</p>
+
+    <h2>Stored on your phone</h2>
+    <ul>
+      <li>trip history: date, duration, distance, average and top speed;</li>
+      <li>app settings: screen mode, units, theme, language, speed limit;</li>
+      <li>GPX files you saved yourself, in the Downloads folder.</li>
+    </ul>
+    <div class="card">
+      <strong>Delete on the device.</strong> Open Android Settings → Apps → GPS Speedometer →
+      Storage → Clear data, or uninstall the app. GPX files are deleted like any other file.
+      No copy exists on our servers, so deleting on the device is final.
+    </div>
+
+    <h2>Analytics and how to remove it</h2>
+    <p>From version 1.0.32 the app sends anonymous statistics to Firebase Analytics (Google):
+      device model and Android version, app version, interface language, app instance ID,
+      advertising ID, and events such as app launch and trip saved with its totals.
+      Coordinates, the route line and trip history are never sent to analytics.</p>
+    <div class="card">
+      <strong>How to request deletion.</strong> Email
+      <a href="mailto:support@getpplapps.com?subject=Data deletion — GPS Speedometer">support@getpplapps.com</a>
+      with the subject “Data deletion”, the phone model and the approximate install date.
+      We will locate the records by app instance ID and delete them within 30 days, replying
+      to your email. By default analytics data is kept for 14 months and then removed by
+      Google automatically.
+    </div>
+
+    <h2>What we never collect</h2>
+    <p>Name, phone number, email, contacts, file contents or precise location. GPS
+      coordinates are processed on the device only — they are needed to compute speed and
+      draw the trip track.</p>
+  </section>
+
+  <p class="muted" style="margin-top:32px">© 2026 PPL Apps · <a href="mailto:support@getpplapps.com">support@getpplapps.com</a></p>
+</div>
+</body>
+</html>
