@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Политика конфиденциальности — Спидометр / Privacy Policy — Speedometer</title>
-<meta name="description" content="Политика конфиденциальности приложения Спидометр (com.frail.speedometer): геолокация обрабатывается только на устройстве, рекламы и аналитики нет. Privacy policy for the Speedometer app.">
+<meta name="description" content="Политика конфиденциальности приложения Спидометр (com.frail.speedometer): геолокация обрабатывается только на устройстве; аналитика и реклама — только с вашего согласия. Privacy policy for the Speedometer app.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#08090b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Политика конфиденциальности — Спидометр / Privacy Policy — Speedometer">
-<meta property="og:description" content="Геолокация обрабатывается только на устройстве. Рекламы, аккаунтов и аналитики нет.">
+<meta property="og:description" content="Геолокация обрабатывается только на устройстве. Аккаунтов нет; аналитика и реклама — только с вашего согласия.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%230B0F14'/%3E%3Cpath d='M35.62 72.38 A26 26 0 1 1 72.38 72.38' fill='none' stroke='%23FF6A00' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M54 54 L69 39' stroke='%23F5F6F8' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='54' cy='54' r='4.5' fill='%23F5F6F8'/%3E%3C/svg%3E">
 
 <style>
@@ -101,10 +101,10 @@
   <!-- ===================== RU ===================== -->
   <section id="ru">
     <div class="card">
-      <p><strong>Коротко.</strong> Приложение не требует аккаунта, не показывает рекламу
-      и не содержит рекламных сетей. Геолокация обрабатывается только на вашем устройстве,
-      а обезличенная статистика использования описана в разделе 3.
-      В сеть приложение обращается за картой и за обезличенной статистикой использования.</p>
+      <p><strong>Коротко.</strong> Приложение не требует аккаунта. Геолокация обрабатывается
+      только на вашем устройстве. В сеть приложение обращается за картой (Geoapify), за
+      обезличенной статистикой (Firebase Analytics — если вы её разрешили) и за рекламой
+      (Google AdMob, только в бесплатной версии). Подписка «Премиум» отключает рекламу.</p>
     </div>
 
     <h2>1. Кто отвечает за обработку данных</h2>
@@ -146,7 +146,22 @@
       максимальной скоростью.</p>
     <p>Координаты, линия маршрута и история поездок в аналитику не передаются. Данные нужны
       только для статистики и оценки эффективности рекламы, не продаются и не используются
-      для построения профиля. Рекламных сетей и облачных хранилищ в приложении нет.</p>
+      для построения профиля. Облачных хранилищ маршрутов нет: история поездок остаётся на устройстве.</p>
+    <p>Пользователи в ЕЭЗ и Великобритании при первом запуске выбирают: «Разрешить» или
+      «Только необходимое». При выборе «Только необходимое» аналитика не собирается;
+      выбор можно изменить в настройках приложения.</p>
+
+    <h3>Google AdMob (реклама)</h3>
+    <p>В бесплатной версии приложение может показывать рекламу, которую предоставляет
+      Google AdMob (Google Ireland Ltd). Для показа и измерения рекламы используются
+      рекламный идентификатор устройства, IP-адрес, тип устройства и версия ОС.
+      Координаты, маршруты и история поездок в рекламный модуль не передаются.</p>
+    <p>Персонализированную рекламу показываем только с вашего согласия: в ЕЭЗ и
+      Великобритании его спрашивает системное окно Google (UMP), и выбор можно изменить
+      в любой момент в настройках приложения. Дополнительно персонализацию можно отключить
+      в настройках Google: «Реклама» → «Отключить персонализацию рекламы».</p>
+    <p>Подписка «Премиум» полностью отключает рекламу. Обработку данных на стороне Google
+      описывает политика конфиденциальности Google.</p>
 
     <h2>4. Разрешения и зачем они</h2>
     <table>
@@ -156,6 +171,7 @@
       <tr><td><code>POST_NOTIFICATIONS</code></td><td>показать это уведомление о работающем GPS</td></tr>
       <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>загрузка тайлов карты</td></tr>
       <tr><td><code>VIBRATE</code></td><td>вибрация при превышении лимита скорости</td></tr>
+      <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>рекламный идентификатор: показ и измерение рекламы в бесплатной версии</td></tr>
       <tr><td><code>SYSTEM_ALERT_WINDOW</code></td><td>необязательное мини-окно со скоростью поверх других приложений — включается только вами</td></tr>
     </table>
     <p>Разрешение на геолокацию можно отозвать в любой момент в настройках Android; без него
@@ -192,9 +208,10 @@
   <section id="en">
     <h2 style="margin-top:40px">Speedometer — Privacy Policy</h2>
     <div class="card">
-      <p><strong>In short.</strong> The app has no account, no ads and no analytics.
-      Your location is processed on your device only. The app uses the network solely to
-      download map tiles from Geoapify.</p>
+      <p><strong>In short.</strong> The app has no account. Your location is processed on
+      your device only. The network is used for map tiles (Geoapify), for anonymous analytics
+      (Firebase Analytics, if you allow it) and for ads (Google AdMob, in the free version).
+      The Premium subscription turns ads off.</p>
     </div>
 
     <h3>1. Who is responsible</h3>
@@ -228,7 +245,21 @@
       with its distance, duration and top speed.</p>
     <p>Coordinates, the route line and trip history are never sent to analytics. The data is
       used only for statistics and ad measurement, is not sold and is not used to build a
-      profile. There are no ad networks or cloud storage in the app.</p>
+      profile. Cloud storage of routes is not used: trip history stays on the device.</p>
+    <p>Users in the EEA and the UK choose on first launch: “Allow” or “Necessary only”.
+      With “Necessary only” no analytics is collected; the choice can be changed in the app
+      settings.</p>
+
+    <h3>Google AdMob (ads)</h3>
+    <p>In the free version the app may show ads provided by Google AdMob (Google Ireland
+      Ltd). Showing and measuring ads uses the advertising ID of the device, IP address,
+      device type and OS version. Coordinates, routes and trip history are never passed to
+      the ad module.</p>
+    <p>Personalised ads are shown only with your consent: in the EEA and the UK it is
+      collected by Google's UMP dialog and can be changed later in the app settings. You can
+      also opt out of ad personalisation in your Google settings.</p>
+    <p>The Premium subscription turns ads off completely. Google's processing is described in
+      the Google Privacy Policy.</p>
 
     <h3>4. Permissions</h3>
     <ul>
@@ -237,6 +268,7 @@
       <li><code>POST_NOTIFICATIONS</code> — to show that notification;</li>
       <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — map tiles;</li>
       <li><code>VIBRATE</code> — vibration when the speed limit is exceeded;</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code> — advertising ID, for showing and measuring ads in the free version;</li>
       <li><code>SYSTEM_ALERT_WINDOW</code> — optional mini window on top of other apps, enabled only by you.</li>
     </ul>
 
